@@ -2,18 +2,13 @@
 
 ### Real-Time AI Fashion Recommendations using MobileNet
 
-**ISPCC 2025** | 7th International Conference on Signal Processing, Computing and Control  
-Track 3 — Advanced Computational Intelligence Systems
+**IEEE ICNGWCET 2026** | [10.1109/ICNGWCET70105.2026.11800325](https://doi.org/10.1109/ICNGWCET70105.2026.11800325)
 
 ---
 
 ## Authors
 
-| Name | Affiliation | Email |
-|------|-------------|-------|
-| Prof. Ashlesha S. Adhatrao | Dept. of AI & Data Science, N K Orchid College of Engg & Tech, Solapur | ashleshaadhatrao@gmail.com |
-| Ms. Vaibhavi Zadbuke | Dept. of AI & Data Science, N K Orchid College of Engg & Tech, Solapur | zadbukevaibhavi@gmail.com |
-| Ms. Shruti G. Waghamare | Dept. of AI & Data Science, N K Orchid College of Engg & Tech, Solapur | waghmareshruti944@gmail.com |
+Ashlesha S. Adhatrao, Vijay A. Sangolgi, Shruti G. Waghamare, Vaibhavi Zadbuke, **Aditya Shirsatrao**, Tarang Shah
 
 ---
 
@@ -170,11 +165,12 @@ Output: `tflite/stylesense_model.tflite` (2.73 MB)
 ## Citation
 
 ```bibtex
-@inproceedings{adhatrao2025stylesense,
-  title     = {StyleSense: Real-Time AI Fashion Recommendations using MobileNet},
-  author    = {Adhatrao, Ashlesha S. and Zadbuke, Vaibhavi and Waghamare, Shruti G.},
-  booktitle = {2025 7th International Conference on Signal Processing, Computing and Control (ISPCC)},
-  year      = {2025}
+@inproceedings{adhatrao2026stylesense,
+  title     = {StyleSense: A Lightweight MobileNet-Based Framework for Real Time Personalized Fashion Recommendation},
+  author    = {Adhatrao, Ashlesha S. and Sangolgi, Vijay A. and Waghamare, Shruti G. and Zadbuke, Vaibhavi and Shirsatrao, Aditya and Shah, Tarang},
+  booktitle = {IEEE ICNGWCET},
+  year      = {2026},
+  doi       = {10.1109/ICNGWCET70105.2026.11800325}
 }
 ```
 
